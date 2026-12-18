@@ -2552,12 +2552,11 @@
         "path": "Photos/Jodhpur/2026-1123-Rajaasthan-NCM_9305.JPG",
         "filename": "2026-1123-Rajaasthan-NCM_9305.JPG",
         "categories": [
-            "Places/National",
-            "Architecture"
+            "People & Culture",
+            "Places/National"
         ],
         "state": "Rajasthan",
         "city": "Jodhpur",
-        "country": "",
         "remarks": "Jaswant Thada",
         "date_added": "2026-12-04"
     },
@@ -2606,14 +2605,11 @@
         "path": "Photos/Jodhpur/2026-1123-Rajaasthan-NCM_9472.JPG",
         "filename": "2026-1123-Rajaasthan-NCM_9472.JPG",
         "categories": [
-            "Places/National",
-            "Architecture",
             "People & Culture",
-            "People & Culture/Street"
+            "Places/National"
         ],
         "state": "Rajasthan",
         "city": "Jodhpur",
-        "country": "",
         "remarks": "",
         "date_added": "2026-12-04"
     },
@@ -2621,14 +2617,11 @@
         "path": "Photos/Jodhpur/2026-1123-Rajaasthan-NCM_9498.JPG",
         "filename": "2026-1123-Rajaasthan-NCM_9498.JPG",
         "categories": [
-            "Places/National",
-            "Architecture",
             "People & Culture",
-            "People & Culture/Street"
+            "Places/National"
         ],
         "state": "Rajasthan",
         "city": "Jodhpur",
-        "country": "",
         "remarks": "One of the Houses in the Blue City",
         "date_added": "2026-12-04"
     },
@@ -2650,14 +2643,11 @@
         "path": "Photos/Jodhpur/2026-1123-Rajaasthan-NCM_9578.JPG",
         "filename": "2026-1123-Rajaasthan-NCM_9578.JPG",
         "categories": [
-            "Places/National",
-            "Architecture",
             "People & Culture",
-            "People & Culture/Street"
+            "Places/National"
         ],
         "state": "Rajasthan",
         "city": "Jodhpur",
-        "country": "",
         "remarks": "A view of the Blue City",
         "date_added": "2026-12-04"
     },
